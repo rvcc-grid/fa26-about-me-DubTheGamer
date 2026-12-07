@@ -32,6 +32,19 @@ footer {
     border-top: 3px solid #58A6FF;
 }
 
+footer p + p {
+    margin-top: 0.5rem;
+}
+
+footer a {
+    color: #58A6FF;
+}
+
+footer a:focus-visible {
+    outline: 2px solid #F0F6FC;
+    outline-offset: 2px;
+}
+
 main {
     max-width: 75rem;
     margin: 0 auto;
@@ -46,7 +59,20 @@ main {
     padding: 10px;
     border: 3px solid #58A6FF;
 }
-#hero img {width: min(100%, 12rem);}
+#hero img {
+    display: block;
+    width: min(100%, 12rem);
+    height: auto;
+    margin: 0 auto;
+    border-radius: 0.5rem;
+}
+
+/* Biography and hobbies */
+#bio p, #Hobbies p {
+    max-width: 65ch;
+    margin: 0 auto 1rem;
+    line-height: 1.65;
+}
 
 /* Hobbies */
 #Hobbies {
@@ -134,18 +160,82 @@ main {
     margin-bottom: 2rem;
 }
 
-#lit div {
+#lit .blog-copy {
     max-width: 65ch;
     margin: 0 auto;
     line-height: 1.65;
 }
 
-#lit p:first-child::first-letter {
+#lit .blog-copy:first-of-type > p:first-child::first-letter {
     float: left;
     margin-right: .15em;
     font-size: 2.75em;
     font-weight: bold;
     line-height: 1;
+}
+
+/* Blog image hover demo */
+#lit .hover-example {
+    max-width: 44rem;
+    margin: 2rem auto;
+}
+
+.hover-example > p {
+    text-align: center;
+}
+
+.hover-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem;
+}
+
+.hover-cards figure {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid #58A6FF;
+    border-radius: 0.5rem;
+    background-color: #21262D;
+}
+
+.hover-photo {
+    overflow: hidden;
+}
+
+.hover-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hover-cards figcaption {
+    padding: 0.75rem 1rem;
+}
+
+.hover-cards summary {
+    width: fit-content;
+    padding-block: 0.5rem;
+    color: #58A6FF;
+    cursor: pointer;
+}
+
+#lit a {
+    color: #58A6FF;
+}
+
+#lit :is(a, summary):focus-visible {
+    outline: 2px solid #F0F6FC;
+    outline-offset: 3px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .hover-photo img {
+        transition: transform 180ms ease-out;
+    }
+
+    .hover-photo:hover img {
+        transform: scale(1.06);
+    }
 }
 
 /* Contact form and confirmation */
@@ -282,13 +372,13 @@ main {
         font-size: 2rem;
     }
 
-    #lit div {
+    #lit .blog-copy {
         max-width: 100%;
         columns: 40rem;
         column-gap: 2rem;
     }
 
-    #lit p {
+    #lit .blog-copy > p {
         margin-top: 0;
     }
 }
