@@ -20,7 +20,11 @@
             <img src="img/simon-says-logo.png" alt="Simon Says" width="3110" height="1302">
             <h1>About Me!</h1>
         </div>
-        <div class="navbar-links">
+        <button class="navbar-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>
+            <span class="navbar-toggle-icon" aria-hidden="true"></span>
+            Menu
+        </button>
+        <div class="navbar-links" id="site-navigation">
             <ul>
                 <li><a class="nav-links" href="#bio">Bio</a></li>
                 <li><a class="nav-links" href="#gallery">Gallery</a></li>
@@ -38,10 +42,10 @@
         <img src="img/kristian-simon.jpg" alt="Portrait of Kristian Simon" width="720" height="960">
     <div>
         <p>Kristian Simon</p>
-        <p>City Township, NJ</p>
+        <p>Raritan Valley Community College, New Jersey</p>
     </div>
     </section>
-    <section id="bio">
+    <section id="bio" tabindex="-1">
         <h2>Biography</h2>
         <p>I'm Kristian Simon, and I'm pursuing a degree in Information Systems and Technology. That's part of what drew me to web development. I want to understand how technology works and how to make it easier for people to use. Building this site has given me a chance to practice both. I can organize information on a page, decide how it should look, and see how those choices affect someone visiting on a phone or a computer.</p>
         <p>One project I'm especially proud of is building my brother's first computer for him. I enjoy working with computer hardware, and it meant a lot to use that interest to build something for someone in my family. Building his first PC was one of many opportunities I've had to put what I know about computers to use.</p>
@@ -58,7 +62,7 @@
         </ul>
     </section>
 
-        <section id="gallery">
+        <section id="gallery" tabindex="-1">
         <!--Gallery of images-->
         <h2>Computer Hardware Gallery</h2>
 
@@ -93,7 +97,7 @@
             </figure>
         </section>
 
-        <article id="lit">
+        <article id="lit" tabindex="-1">
             <h2>CSS Image Hover Effects: A Closer Look at My PC Builds</h2>
 
             <div class="blog-copy">
@@ -146,7 +150,7 @@
             </div>
         </article>
 
-        <section id="contact">
+        <section id="contact" tabindex="-1">
             <h2>Contact Me</h2>
             <form action="https://api.web3forms.com/submit" method="post">
                 <input type="hidden" name="access_key" value="dbedf14b-65b9-4baa-9605-907f5a5af1c8">
@@ -196,5 +200,6 @@
     <p><a href="https://github.com/rvcc-grid/fa26-about-me-DubTheGamer">View this project on GitHub</a></p>
  </footer>
     <script src="https://web3forms.com/client/script.js" async defer></script>
+    <script src="js/nav.js" defer></script>
 </body>
 </html>

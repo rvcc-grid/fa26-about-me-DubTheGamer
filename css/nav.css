@@ -43,6 +43,43 @@ main {
   height: auto;
 }
 
+/* Mobile menu toggle. Links stay visible when JavaScript is unavailable. */
+.navbar-toggle {
+  display: none;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #58A6FF;
+  border-radius: 0.25rem;
+  background-color: #21262D;
+  color: #F0F6FC;
+  font: inherit;
+  cursor: pointer;
+}
+
+.navbar-toggle-icon {
+  width: 1.1em;
+  height: 0.8em;
+  border-block: 2px solid currentColor;
+  background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+}
+
+.navbar-toggle:focus-visible {
+  outline: 2px solid #58A6FF;
+  outline-offset: 2px;
+}
+
+@media screen and (width < 48rem) {
+  .navbar-toggle:not([hidden]) {
+    display: inline-flex;
+  }
+
+  .navbar-toggle:not([hidden])[aria-expanded="false"] + .navbar-links {
+    display: none;
+  }
+}
+
 /* Navigation list */
 .navbar-links {
   width: 100%;

@@ -32,6 +32,10 @@ I chose **Midnight Technology** to give the hardware photos and video a dark bac
 | Borders and accents | `#58A6FF` | `rgb(88, 166, 255)` |
 | Primary text | `#F0F6FC` | `rgb(240, 246, 252)` |
 
+## Navigation
+
+The navbar links to Bio, Gallery, Blog, and Contact Me. On smaller screens, a Menu button with a hamburger icon opens and closes the links. You can open it with the keyboard, close it with Escape, or select a link to close the menu and move to that section. At 48 rem and above, the links are always visible in a horizontal row beside the branding. If JavaScript is unavailable, the links stay visible.
+
 ## Citations
 
 - Typography from Google Fonts. [Bitcount Ink](https://fonts.google.com/specimen/Bitcount+Ink) and [Google Sans](https://fonts.google.com/specimen/Google+Sans).
