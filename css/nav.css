@@ -1,60 +1,97 @@
-/* make scrolling smooth */
-html {
-  scroll-behavior: smooth;
+/* Smooth scrolling for section links */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
-/* 
- get rid of padding & sizing on body so
- header is at top
-*/
-
+/* Keep the header flush with the viewport and pad the content. */
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-
-/* add some padding back to rest of page */
 main {
   padding: 2vw;
 }
 
-/* navbar */
-nav {
+/* Navbar */
+.navbar {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 75rem;
+  margin-inline: auto;
   background-color: #161B22;
   color: #F0F6FC;
-  text-align: center;
 }
 
-
-/* logo */
-.logo   {
+.navbar .logo {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  padding-left: 2vw;
-padding-right: 2vw;
+  justify-content: center;
+  gap: 0.5rem;
 }
 
+.navbar .logo img {
+  display: block;
+  width: 11rem;
+  max-width: 100%;
+  height: auto;
+}
 
+/* Navigation list */
+.navbar-links {
+  width: 100%;
+}
 
+.navbar-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
-/* navigation list */
-.navbar-links li
+/* Links, hover and keyboard focus */
+.nav-links {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.25rem;
+  color: #F0F6FC;
+  text-decoration: none;
+  white-space: nowrap;
+}
 
-/*  
- style all a tags in header 
- and then on hover
-*/
+.nav-links:hover,
+.nav-links:focus-visible {
+  background-color: #21262D;
+  color: #58A6FF;
+  text-decoration: underline;
+}
 
+.nav-links:focus-visible {
+  outline: 2px solid #58A6FF;
+  outline-offset: 2px;
+}
 
+/* Let the title and horizontal menu share a row at wider sizes. */
+@media screen and (min-width: 48rem) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
 
+  .navbar-links {
+    width: auto;
+  }
 
-
-/* 
-media query for non-mobile nav bar
-min-width set to width of nav elements 
-such that no text wraps 
-*/
+  .navbar-links ul {
+    flex-direction: row;
+    align-items: center;
+  }
+}
