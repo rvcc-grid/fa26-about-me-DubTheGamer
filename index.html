@@ -152,7 +152,7 @@
 
         <section id="contact" tabindex="-1">
             <h2>Contact Me</h2>
-            <form action="https://api.web3forms.com/submit" method="post">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="post">
                 <input type="hidden" name="access_key" value="dbedf14b-65b9-4baa-9605-907f5a5af1c8">
                 <input type="hidden" name="subject" value="New message from my About Me page">
                 <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-DubTheGamer/thanks.html">
@@ -190,6 +190,7 @@
                     </fieldset>
                     <div data-class="h-captcha" data-captcha="true" data-theme="dark" data-size="compact"></div>
                     <button class="contact-button" type="submit">Send Message</button>
+                    <p id="contact-status" role="status"></p>
                 </fieldset>
             </form>
         </section>
@@ -201,5 +202,6 @@
  </footer>
     <script src="https://web3forms.com/client/script.js" async defer></script>
     <script src="js/nav.js" defer></script>
+    <script src="js/contact.js" defer></script>
 </body>
 </html>
