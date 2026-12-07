@@ -47,4 +47,4 @@ The navbar links to Bio, Gallery, Blog, and Contact Me. On smaller screens, a Me
 
 ## License
 
-License choice pending for the final submission. Third-party assets retain their respective licenses.
+All rights reserved for my original work. Third-party assets retain their respective licenses.
