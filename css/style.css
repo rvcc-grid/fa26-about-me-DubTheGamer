@@ -1,6 +1,6 @@
 body {
- background-color:#104F82;
- color:#FFFFFF;
+ background-color:#0D1117;
+ color:#F0F6FC;
  margin: 0;
  font-family: "Google Sans", sans-serif;
 
@@ -12,12 +12,12 @@ h1,h2,h3,h4,h5,h6 {
 }
 header, footer {
     text-align: center;
-    background-color: #191082;
+    background-color: #161B22;
     padding: 1rem;
 }
 
 header {
-    border-bottom: 3px solid #107382;
+    border-bottom: 3px solid #58A6FF;
 }
 
 header img {
@@ -29,7 +29,7 @@ header h1, footer p {
 }
 
 footer {
-    border-top: 3px solid #107382;
+    border-top: 3px solid #58A6FF;
 }
 
 main {
@@ -41,10 +41,10 @@ main {
 /* The Hero */
 #hero, #gallery {
     text-align: center;
-    background-color: #1F826E;
-    color: #FFFFFF;
+    background-color: #21262D;
+    color: #F0F6FC;
     padding: 10px;
-    border: 3px solid #107382;
+    border: 3px solid #58A6FF;
 }
 #hero img {width: min(100%, 12rem);}
 
@@ -68,17 +68,17 @@ main {
 
 #Hobbies li {
     padding: .6rem 1rem;
-    background-color: #102B82;
-    border-left: 4px solid #107382;
+    background-color: #21262D;
+    border-left: 4px solid #58A6FF;
 }
 
 #Hobbies li:nth-child(even) {
-    background-color: #1F826E;
+    background-color: #161B22;
 }
 
 /* Gallery */
 #gallery {
-    background-color: #102B82;
+    background-color: #21262D;
     padding: 1rem;
 }
 
@@ -100,15 +100,15 @@ main {
 
 #gallery hr {
     border: 0;
-    border-top: 3px solid #107382;
+    border-top: 3px solid #58A6FF;
 }
 
 /* Midterm video */
 #myVideo {
     margin-top: 2rem;
     padding: 1rem;
-    border: 3px solid #107382;
-    background-color: #102B82;
+    border: 3px solid #58A6FF;
+    background-color: #21262D;
     text-align: center;
 }
 
@@ -146,6 +146,122 @@ main {
     font-size: 2.75em;
     font-weight: bold;
     line-height: 1;
+}
+
+/* Contact form and confirmation */
+#contact, .contact-confirmation {
+    max-width: 44rem;
+    margin: 2rem auto;
+}
+
+#contact form > fieldset, .contact-confirmation {
+    min-width: 0;
+    margin-inline: auto;
+    padding: clamp(0.75rem, 3vw, 1.5rem);
+    border: 2px solid #58A6FF;
+    border-radius: 0.5rem;
+    background-color: #21262D;
+}
+
+#contact legend {
+    padding-inline: 0.35rem;
+    color: #F0F6FC;
+    font-weight: 700;
+}
+
+.contact-fields {
+    display: grid;
+    gap: 1rem;
+}
+
+.contact-fields label {
+    display: grid;
+    min-width: 0;
+    gap: 0.35rem;
+}
+
+.contact-fields :is(input, select, textarea) {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem;
+    border: 1px solid #58A6FF;
+    border-radius: 0.25rem;
+    background-color: #0D1117;
+    color: #F0F6FC;
+    font: inherit;
+    color-scheme: dark;
+}
+
+.contact-fields textarea {
+    resize: vertical;
+}
+
+.contact-follow-up {
+    margin: 1.25rem 0;
+    padding: 0;
+    border: 0;
+}
+
+.contact-follow-up legend {
+    padding: 0;
+}
+
+.contact-follow-up ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-follow-up input {
+    accent-color: #58A6FF;
+}
+
+.contact-button {
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background-color: #58A6FF;
+    color: #0D1117;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contact-button:hover {
+    background-color: #F0F6FC;
+}
+
+#contact :focus-visible, .contact-confirmation a:focus-visible {
+    outline: 2px solid #F0F6FC;
+    outline-offset: 3px;
+}
+
+.contact-confirmation {
+    text-align: center;
+}
+
+.contact-confirmation a {
+    color: #58A6FF;
+}
+
+@media screen and (width >= 600px) {
+    .contact-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-message {
+        grid-column: 1 / -1;
+    }
+
+    .contact-button {
+        width: auto;
+    }
 }
 
 /* Tablet: place captions beside the photos. */
