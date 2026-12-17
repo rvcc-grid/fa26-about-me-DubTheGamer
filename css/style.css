@@ -106,6 +106,20 @@ main {
     background-color: #161B22;
 }
 
+.gaming {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    flex-wrap: wrap;
+}
+
+.gaming img {
+    object-fit: cover;
+    object-position: 44% center;
+    mix-blend-mode: screen;
+}
+
 /* Gallery */
 #gallery {
     background-color: #21262D;
