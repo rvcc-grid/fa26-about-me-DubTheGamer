@@ -10,6 +10,10 @@ h1,h2,h3,h4,h5,h6 {
     font-family: "Bitcount Ink", sans-serif;
     font-size:30pt;
 }
+.ios-heading-font :is(h1, h2, h3, h4, h5, h6) {
+    font-family: "Bitcount", sans-serif;
+}
+
 header, footer {
     text-align: center;
     background-color: #161B22;
